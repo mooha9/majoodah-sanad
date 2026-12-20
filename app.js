@@ -22,7 +22,7 @@
  }
  window.addEventListener('hashchange',show);show();
  $('.cols button').forEach(function(b){
-  function on(){$('.cols button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.querySelector('.say').textContent=b.dataset.say}
+  function on(){$('.cols button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.querySelector('#s-docs-stats .say').textContent=b.dataset.say}
   b.addEventListener('click',on);b.addEventListener('mouseenter',on);b.addEventListener('focus',on);
  });
  var d=document.querySelector('dialog');

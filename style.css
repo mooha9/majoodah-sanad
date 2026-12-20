@@ -94,6 +94,11 @@ details[open]>summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
 .out div{background:#fff;padding:16px 18px;font-size:15.5px;line-height:1.85}
 .out b{display:block;color:var(--p);font-size:16.5px}
 
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0 26px}
+.scale div{background:var(--tint);border-radius:var(--r);padding:12px 14px;font-size:15px;line-height:1.7}
+.scale b{display:block;color:var(--p);font-size:22px;line-height:1.4}
+.page ol:not(.time){padding-right:24px;margin:8px 0 18px}
+
 /* الرسوم */
 .key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;margin:0 0 14px}
 .key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--s1);margin-left:8px;vertical-align:-1px}
@@ -151,6 +156,7 @@ dialog p{color:#fff;text-align:center;margin:10px 0 0;font-size:15.5px}
 dialog button{display:block;margin:0 auto 10px;background:#fff;border:0;border-radius:6px;padding:7px 24px;font-weight:600}
 
 @media(max-width:860px){
+ .scale{grid-template-columns:1fr;gap:6px}.scale div{display:flex;gap:14px;align-items:center;padding:8px 14px}
  body{font-size:16.5px}.wrap{padding:0 18px}
  .bar .wrap{flex-wrap:wrap;gap:0}.bar .brand{padding:10px 0 2px}.bar .brand img{height:30px}
  .tabs{flex:0 0 calc(100% + 36px);margin:0 -18px;padding:0 10px}.tabs a{padding:9px 11px 8px}
