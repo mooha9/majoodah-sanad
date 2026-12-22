@@ -155,6 +155,9 @@ dialog img{max-width:94vw;max-height:82vh;width:auto;margin:auto;background:#fff
 dialog p{color:#fff;text-align:center;margin:10px 0 0;font-size:15.5px}
 dialog button{display:block;margin:0 auto 10px;background:#fff;border:0;border-radius:6px;padding:7px 24px;font-weight:600}
 
+.out.kpi b{font-size:30px;line-height:1.35;margin-bottom:2px}.out.kpi div{color:var(--mut)}
+table.res{min-width:880px}table.res td,table.res th{vertical-align:middle}table.res tbody th{min-width:230px;font-weight:400;background:var(--tint)}table.res tr.grp th{background:#fff;color:var(--p);font-weight:700;padding-top:16px}table.res td,table.res thead th{white-space:nowrap}.sb span{display:block;width:120px;height:10px;border-radius:5px;background:linear-gradient(to left,var(--p) 0 var(--a),var(--s1) 0 calc(var(--a) + var(--b)),var(--s2) 0);opacity:.95}.sb span{background:linear-gradient(to left,var(--p) var(--a),#d9a7d1 var(--a) calc(var(--a) + var(--b)),var(--s2) calc(var(--a) + var(--b)))}
+.key{font-size:14px;color:var(--mut);display:flex;gap:6px 14px;flex-wrap:wrap;align-items:center;margin:6px 0 0}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:-8px}.key .k5{background:var(--p)}.key .k4{background:#d9a7d1}.key .k3{background:var(--s2)}
 @media(max-width:860px){
  .scale{grid-template-columns:1fr;gap:6px}.scale div{display:flex;gap:14px;align-items:center;padding:8px 14px}
  body{font-size:16.5px}.wrap{padding:0 18px}
@@ -168,7 +171,7 @@ dialog button{display:block;margin:0 auto 10px;background:#fff;border:0;border-r
  .two,.side,.demo{grid-template-columns:1fr;gap:24px}.facts{grid-template-columns:1fr}
  .side .pic{max-width:300px}
  .agenda{flex-direction:column}.agenda div{flex:none!important;display:flex;gap:12px}.agenda b{flex:0 0 76px}
- .time li{grid-template-columns:1fr;gap:0}.out{grid-template-columns:1fr}
+ .time li{grid-template-columns:1fr;gap:0}.out{grid-template-columns:1fr}.out.kpi b{font-size:26px}
  .pics,.pics.p2{grid-template-columns:1fr 1fr;gap:14px}.pic img{height:150px}.pic.doc img{height:220px}
  .books{grid-template-columns:1fr 1fr}
  .cols,.axis{gap:3px}.cols{height:220px}.cols em{font-size:12px}.axis{font-size:10.5px}
