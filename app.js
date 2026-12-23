@@ -30,4 +30,6 @@
   d.querySelector('img').src=b.dataset.full;d.querySelector('img').alt=d.querySelector('p').textContent=b.querySelector('span').textContent;d.showModal()})});
  d.addEventListener('click',function(e){if(e.target===d||e.target.tagName==='BUTTON')d.close()});
  window.addEventListener('beforeprint',function(){$('details').forEach(function(x){x.open=true})});
+ var tw=document.querySelector('.tweet');
+ if(tw){var dd=tw.closest('details'),go=function(){if(window.twttr||document.getElementById('twjs'))return;var sc=document.createElement('script');sc.id='twjs';sc.async=true;sc.src='https://platform.twitter.com/widgets.js';document.body.appendChild(sc)};dd?dd.addEventListener('toggle',function(){if(dd.open)go()}):go()}
 })();

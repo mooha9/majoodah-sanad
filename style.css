@@ -99,6 +99,10 @@ details[open]>summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
 .scale b{display:block;color:var(--p);font-size:22px;line-height:1.4}
 .page ol:not(.time){padding-right:24px;margin:8px 0 18px}
 
+.tweet{max-width:550px;margin:8px auto 4px}
+.tweet blockquote{margin:0;border:1px solid var(--line);border-radius:var(--r);padding:16px 20px;background:var(--tint);line-height:2}
+.tweet blockquote p{margin:0 0 10px}
+
 /* الرسوم */
 .key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;margin:0 0 14px}
 .key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--s1);margin-left:8px;vertical-align:-1px}
